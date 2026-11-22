@@ -5,15 +5,15 @@ order: 10
 
 # Installation
 
-omnibase/video is installed first (its [installation](https://github.com/glitchr-omnisense/omnibase-video/blob/main/docs/installation.md)).
+omnipack/video is installed first (its [installation](https://github.com/glitchr-omnisense/omnipack-video/blob/main/docs/installation.md)).
 
 ```bash
-composer require omnibase/broadcast
+composer require omnipack/broadcast
 ```
 
 ```php
 // config/bundles.php
-Omnisong\Bridge\Symfony\OmnisongBundle::class => ['all' => true],   // omnibase/music's dependency
+Omnisong\Bridge\Symfony\OmnisongBundle::class => ['all' => true],   // omnipack/music's dependency
 Base\Music\MusicBundle::class => ['all' => true],
 Base\Broadcast\BroadcastBundle::class => ['all' => true],
 ```
@@ -34,15 +34,15 @@ broadcast:
 ```
 
 ```twig
-{# the layout, after omnibase/video's stylesheet #}
+{# the layout, after omnipack/video's stylesheet #}
 <link rel="stylesheet" href="{{ asset('bundles/broadcast/css/broadcast.css') }}">
 ```
 
 Then a migration: `broadcast_programme`, `broadcast_episode`,
 `broadcast_performance`, `broadcast_performance_performer`, `broadcast_song`,
-`broadcast_profile` (and omnibase/music's tables).
+`broadcast_profile` (and omnipack/music's tables).
 
-A show's site usually closes omnibase/video's uploads and plays its films
+A show's site usually closes omnipack/video's uploads and plays its films
 where they are:
 
 ```yaml
@@ -57,9 +57,9 @@ video:
 
 - PHP 8.2 or later;
 - doctrine/orm 2.15 or 3;
-- omnisense/omnibase 7.0 or later 7.x, omnibridge/symfony 3.0 or later, omnibase/admin 2.x,
+- omnisense/omnibase 7.0 or later 7.x, omnibridge/symfony 3.0 or later, omnipack/admin 2.x,
   doctrine/doctrine-bundle 2.13 or 3;
-- omnibase/video and omnibase/music (and omnisong, omnibase/music's
+- omnipack/video and omnipack/music (and omnisong, omnipack/music's
   dependency);
 - Symfony 7 or 8 (config, dependency-injection, http-kernel, twig-bundle).
 

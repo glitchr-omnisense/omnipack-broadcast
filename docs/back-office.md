@@ -30,7 +30,7 @@ gives each its song and marks it recognised.
 
 The performances screen filters on recognised, kind, cover and episode. The
 screens grant their writes to `ROLE_ADMIN` with EasyAdmin's action
-permissions rather than omnibase/admin's `#[OpenToAdmins]`.
+permissions rather than omnipack/admin's `#[OpenToAdmins]`.
 
 ## The tile
 
@@ -42,7 +42,7 @@ episodes.
 ## A known limit
 
 A performance's artists are shown, not edited, on its screen:
-omnibase/admin's association widget cannot list omnibase/music's
+omnipack/admin's association widget cannot list omnipack/music's
 `Performer` (its `kind` is a PHP enum the widget turns into a string). The
 artists of a performance come from its title; to change them, correct the
 title's reading in code or the performers in the database until the widget

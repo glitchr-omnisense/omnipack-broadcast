@@ -1,9 +1,9 @@
 {
-    "name": "omnibase/broadcast",
+    "name": "omnipack/broadcast",
     "description": "A broadcast's site on omnibase: a programme, its episodes, what was played on stage (performances), the songs and who sang them - on omnibase/video's films and omnibase/music's performers.",
     "type": "symfony-bundle",
     "license": "MIT",
-    "homepage": "https://github.com/glitchr-omnisense/omnibase-broadcast",
+    "homepage": "https://github.com/glitchr-omnisense/omnipack-broadcast",
     "authors": [
         {
             "name": "Marco Meyer",
@@ -11,8 +11,8 @@
         }
     ],
     "support": {
-        "source": "https://github.com/glitchr-omnisense/omnibase-broadcast",
-        "issues": "https://github.com/glitchr-omnisense/omnibase-broadcast/issues"
+        "source": "https://github.com/glitchr-omnisense/omnipack-broadcast",
+        "issues": "https://github.com/glitchr-omnisense/omnipack-broadcast/issues"
     },
     "require": {
         "php": "^8.2",
@@ -20,9 +20,9 @@
         "doctrine/doctrine-bundle": "^2.13|^3.0",
         "omnibridge/symfony": "^3.0",
         "omnisense/omnibase": "^7.0",
-        "omnibase/admin": "^2.0",
-        "omnibase/music": "^2.0",
-        "omnibase/video": "^2.0",
+        "omnipack/admin": "^2.0",
+        "omnipack/music": "^2.0",
+        "omnipack/video": "^2.0",
         "symfony/config": "^7.0|^8.0",
         "symfony/dependency-injection": "^7.0|^8.0",
         "symfony/http-kernel": "^7.0|^8.0",
@@ -32,6 +32,9 @@
         "omnibridge/doctrine": "^3.0|^4.0",
         "omnibridge/eloquent": "^2.0",
         "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "replace": {
+        "omnibase/broadcast": "self.version"
     },
     "autoload": {
         "psr-4": {

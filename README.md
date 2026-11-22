@@ -6,9 +6,9 @@ song played live (by whom, their own or a cover, a duet), an interview, the
 whole show, a bonus. Written for one music show, no more general than it
 needed.
 
-- The films are [omnibase/video](https://github.com/glitchr-omnisense/omnibase-video)'s
+- The films are [omnipack/video](https://github.com/glitchr-omnisense/omnipack-video)'s
   (`Video`, its player, comments, lists, suggestions).
-- The artists are [omnibase/music](https://github.com/glitchr-omnisense/omnibase-music)'s
+- The artists are [omnipack/music](https://github.com/glitchr-omnisense/omnipack-music)'s
   `Performer`; a `Profile` gives one a page (address, story, picture).
 - `Programme`, `Episode`, `Performance`, `Song` are this bundle's.
 - `TitleParser` reads a film's title - `Artiste A / Artiste B "Chanson"
@@ -16,13 +16,13 @@ needed.
 - Pages: the episodes by year, an episode (the whole show, the order of
   passage), the artists, an artist, a song and every version of it played
   on stage, the covers, the duets.
-- The suggestions of omnibase/video learn "same artist" and "same episode"
+- The suggestions of omnipack/video learn "same artist" and "same episode"
   (`BroadcastAffinity`).
 - Back office: episodes, performances (the titles not understood, to
   complete), songs, artists' pages, a dashboard tile.
 
 ```bash
-composer require omnibase/broadcast
+composer require omnipack/broadcast
 ```
 
 Under Symfony it runs on the core's Symfony host: Composer brings `omnisense/omnibase` 7.0 and

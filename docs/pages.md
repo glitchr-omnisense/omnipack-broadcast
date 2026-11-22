@@ -17,7 +17,7 @@ order: 31
 | `broadcast_song` | `/chanson/{slug}` | every version of a song played on stage |
 | `broadcast_covers`, `broadcast_duets` | `/reprises`, `/duos` | the most seen first |
 
-They extend `layout1.html.twig` and use omnibase/video's custom properties.
+They extend `layout1.html.twig` and use omnipack/video's custom properties.
 An unknown episode, artist or song is a 404.
 
 ## What each page shows
@@ -48,7 +48,7 @@ Only the films that are online (published, not taken down) are listed.
 {% set profiles = broadcast_profiles(performers) %}      {# performer id => Profile, for the links #}
 ```
 
-On a film's page, omnibase/video leaves a block for it - the application
+On a film's page, omnipack/video leaves a block for it - the application
 overrides the template once:
 
 ```twig
@@ -71,13 +71,13 @@ A home page asks the repositories: `EpisodeRepository::findLatest(1)`,
 |---|---|
 | `@Broadcast/client/_performance.html.twig` | `performance`, `profiles`, `show_episode` |
 | `@Broadcast/client/_episode.html.twig` | `episode` |
-| `@Broadcast/client/_info.html.twig` | `video`: what the film is, under omnibase/video's player |
+| `@Broadcast/client/_info.html.twig` | `video`: what the film is, under omnipack/video's player |
 
 ## Suggestions
 
-`Base\Broadcast\Suggest\BroadcastAffinity` implements omnibase/video's
+`Base\Broadcast\Suggest\BroadcastAffinity` implements omnipack/video's
 `AffinityInterface`: `groups($videos)` returns, for each film, its artists and
-its episode as groups, weighed like omnibase/video's own (an artist as a
-channel, 3; an episode as a list, 2). omnibase/video's suggestions then put
+its episode as groups, weighed like omnipack/video's own (an artist as a
+channel, 3; an episode as a list, 2). omnipack/video's suggestions then put
 the films of the same artist and of the same episode next to the one being
 watched.

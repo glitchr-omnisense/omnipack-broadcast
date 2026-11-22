@@ -39,13 +39,13 @@ public function index(
 ## Services
 
 `config/services.php` autowires and autoconfigures the bundle's classes; the
-admin screens and the tile are loaded with omnibase/admin.
+admin screens and the tile are loaded with omnipack/admin.
 
 | Service | Role |
 |---|---|
 | `Base\Broadcast\Service\TitleParser` | `parse()`, `kind()`, `artists()` |
 | `Base\Broadcast\Service\Catalogue` | `artist()`, `song()`, `reset()`, `slug()` |
-| `Base\Broadcast\Suggest\BroadcastAffinity` | tagged `video.affinity` by omnibase/video's interface |
+| `Base\Broadcast\Suggest\BroadcastAffinity` | tagged `video.affinity` by omnipack/video's interface |
 | `Base\Broadcast\Twig\BroadcastExtension` | `broadcast_performance()`, `broadcast_profiles()` |
 | the five repositories | [The model](model.md) |
 

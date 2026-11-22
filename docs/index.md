@@ -1,11 +1,11 @@
 ---
-title: omnibase/broadcast
+title: omnipack/broadcast
 order: 1
 ---
 
-# omnibase/broadcast
+# omnipack/broadcast
 
-omnibase/broadcast is a broadcast's site on omnibase: a programme, its
+omnipack/broadcast is a broadcast's site on omnibase: a programme, its
 episodes, and for each film of an episode what it is - a song played live (by
 whom, their own or a cover, a duet), an interview, the whole show, a bonus.
 It was written for one music show and is no more general than that needed.
@@ -22,17 +22,17 @@ Its namespace is `Base\Broadcast\`.
   songs played more than once, a song, the covers, the duets
   ([Pages and Twig](pages.md)).
 - Two Twig functions and the partials a film's page and a home page include.
-- An affinity for omnibase/video's suggestions: same artist, same episode.
+- An affinity for omnipack/video's suggestions: same artist, same episode.
 - Five back office screens and a tile counting the titles not understood
   ([Back office](back-office.md)).
 - English and French messages (domain `broadcast`).
 
 ## What it builds on
 
-- omnibase/video's films: `Video`, `Channel`, the player, comments, lists,
+- omnipack/video's films: `Video`, `Channel`, the player, comments, lists,
   suggestions;
-- omnibase/music's `Performer` for the artists;
-- omnisense/omnibase and omnibase/admin.
+- omnipack/music's `Performer` for the artists;
+- omnisense/omnibase and omnipack/admin.
 
 The bundle imports nothing by itself: a site reads its source (a channel's
 films, a list of titles) and makes episodes and performances with

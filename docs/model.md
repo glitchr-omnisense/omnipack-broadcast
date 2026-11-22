@@ -9,7 +9,7 @@ order: 20
 |---|---|---|
 | `Programme` | `broadcast_programme` | the show: name, slug, description, the `Channel` its films are on |
 | `Episode` | `broadcast_episode` | one broadcast: number (unique in its programme), `airedAt`, picture (an address), `full` (the whole show as one `Video`), `origin`, its performances in order |
-| `Performance` | `broadcast_performance` | what one film is: its episode, its `Video` (one to one), its position, its kind (`live`, `interview`, `full`, `bonus`), its `Song`, `cover`, its performers (omnibase/music's `Performer`), the title as it was written, whether it was understood |
+| `Performance` | `broadcast_performance` | what one film is: its episode, its `Video` (one to one), its position, its kind (`live`, `interview`, `full`, `bonus`), its `Song`, `cover`, its performers (omnipack/music's `Performer`), the title as it was written, whether it was understood |
 | `Song` | `broadcast_song` | a title and who made it known; its page gathers every version |
 | `Profile` | `broadcast_profile` | an artist's page: the `Performer`, a slug, a biography, a picture |
 
@@ -40,14 +40,14 @@ exists). What it makes in one run is remembered until `reset()`.
 
 ## Suggestions
 
-`Suggest\BroadcastAffinity` implements omnibase/video's `AffinityInterface`
+`Suggest\BroadcastAffinity` implements omnipack/video's `AffinityInterface`
 ([Pages and Twig](pages.md#suggestions)).
 
 ## Fields and methods
 
 `Episode`: `number` is unique within its programme (`broadcast_episode_number`
 on programme and number); `airedAt` is a date; `image` is an address, not a
-stored file; `full` is the whole show as one omnibase/video `Video` (SET NULL
+stored file; `full` is the whole show as one omnipack/video `Video` (SET NULL
 when the film goes); `origin` is free text, where the episode came from.
 `getYear()`, `getByKind($kind)` (its performances of one kind, in order),
 `getPerformers()` (everyone on it, once each).
@@ -68,7 +68,7 @@ else's.
 `biography`, `image` (an address), `looked` (whether someone looked the
 artist up already). `getName()` is the performer's.
 
-`Programme`: `slug` (unique, 80), `name`, `description`, the omnibase/video
+`Programme`: `slug` (unique, 80), `name`, `description`, the omnipack/video
 `Channel` its films are on (SET NULL).
 
 ## Catalogue in detail
